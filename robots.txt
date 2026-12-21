@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sag.muruk.kr/sitemap.xml
