@@ -138,26 +138,26 @@ page('about', '소개', 'ABOUT', '세에모를 소개해요', '사격과 에어�
 activity = toc([('y2026', '2026년'), ('booth', '축제 부스 「세에모 레인지」'), ('y2025', '2025년'), ('y2024', '2024년 · 창립')]) + '''
 
 <h2 id="y2026">2026년</h2>
-<h3>1학기</h3>
-<ul class="tl">
-  <li><time>3월</time>신입 부원 모집, 회칙 개편, 공용 장비 대여 시작</li>
-  <li><time>봄</time>플래툰 컨벤션 참가</li>
-  <li class="k"><time>5월 9일</time>여주 플레이그라운드 대학 연합전</li>
-  <li class="k"><time>5월 20일 ~ 22일</time>세종대 축제 사격 부스 「세에모 레인지」</li>
-  <li><time>6월</time>강남 실탄 사격장 방문</li>
-  <li><time>1학기</time>사당 뱅브로스 사격장 모임</li>
-  <li><time>7월 4일</time>노리마루 서바이벌 게임</li>
-</ul>
-''' + gal([('yeoju5-run','여주 대학 연합전','2026년 5월'),('norimaru7-team','노리마루 게임','2026년 7월'),('norimaru7-action','노리마루 게임','2026년 7월'),('bang-group','뱅브로스 사격장','1학기 사격 모임'),('platoon','플래툰 컨벤션','에어소프트 행사')]) + '''
 <h3>2학기</h3>
 <ul class="tl">
-  <li><time>9월</time>2학기 OT</li>
-  <li><time>10월 9일</time>한글날 노리마루 게임</li>
-  <li class="k"><time>가을</time>KCTC 민간 마일즈 경연대회 참가</li>
   <li class="k"><time>11월 14일</time>여주 대학 연합전</li>
+  <li class="k"><time>가을</time>KCTC 민간 마일즈 경연대회 참가</li>
+  <li><time>10월 9일</time>한글날 노리마루 게임</li>
+  <li><time>9월</time>2학기 OT</li>
 </ul>
 
-''' + gal([('ot2-shoot','2학기 OT','사격장에서'),('norimaru10-kneel','한글날 노리마루 게임','2026년 10월'),('kctc-tank','KCTC 마일즈 경연대회','전시 전차'),('kctc-rpg','KCTC 마일즈 경연대회','2026년 가을'),('yeoju11','여주 대학 연합전','2026년 11월')]) + '''
+''' + gal([('yeoju11','여주 대학 연합전','2026년 11월'),('kctc-rpg','KCTC 마일즈 경연대회','2026년 가을'),('kctc-tank','KCTC 마일즈 경연대회','전시 전차'),('norimaru10-kneel','한글날 노리마루 게임','2026년 10월'),('ot2-shoot','2학기 OT','사격장에서')]) + '''
+<h3>1학기</h3>
+<ul class="tl">
+  <li><time>7월 4일</time>노리마루 서바이벌 게임</li>
+  <li><time>1학기</time>사당 뱅브로스 사격장 모임</li>
+  <li><time>6월</time>강남 실탄 사격장 방문</li>
+  <li class="k"><time>5월 20일 ~ 22일</time>세종대 축제 사격 부스 「세에모 레인지」</li>
+  <li class="k"><time>5월 9일</time>여주 플레이그라운드 대학 연합전</li>
+  <li><time>봄</time>플래툰 컨벤션 참가</li>
+  <li><time>3월</time>신입 부원 모집, 회칙 개편, 공용 장비 대여 시작</li>
+</ul>
+''' + gal([('norimaru7-team','노리마루 게임','2026년 7월'),('norimaru7-action','노리마루 게임','2026년 7월'),('bang-group','뱅브로스 사격장','1학기 사격 모임'),('yeoju5-run','여주 대학 연합전','2026년 5월'),('platoon','플래툰 컨벤션','에어소프트 행사')]) + '''
 <h2 id="booth">축제 부스 「세에모 레인지」</h2>
 <p>세종대 축제 기간에 학우들이 직접 쏴 볼 수 있는 사격 체험장을 열어요. 오락실 사격 게임이나 문구점 딱총과는 다른 반동과 타격감을 느낄 수 있어요. 부스는 사전 안전성 테스트를 거치고, 부원이 사로마다 붙어 안전수칙을 지도해요.</p>
 ''' + gal([('fest26-poster','2026 SAG RANGE','부스 포스터'),('fest26-booth','세에모 레인지','비 오는 날에도'),('fest26-shoot','사격 체험','학우가 직접 쏴 봐요'),('fest26-price','가격표','2026년')]) + '''
@@ -173,29 +173,29 @@ activity = toc([('y2026', '2026년'), ('booth', '축제 부스 「세에모 레�
 
 <h2 id="y2025">2025년</h2>
 <ul class="tl">
-  <li class="k"><time>1월 18일</time>건국대학교 주최 곤지암 게임</li>
-  <li><time>4월 5일</time>NTF팀 주최 곤지암 게임</li>
-  <li><time>4월 6일</time>사당 뱅브로스 사격장 모임</li>
-  <li><time>5월 1일</time>공식 노션 개설</li>
-  <li><time>5월 7일 ~ 16일</time>1주년 「총짤 이벤트」</li>
-  <li class="k"><time>5월 14일 ~ 16일</time>세종대 축제 부스</li>
   <li><time>10월</time>사당 뱅브로스 사격장 모임</li>
+  <li class="k"><time>5월 14일 ~ 16일</time>세종대 축제 부스</li>
+  <li><time>5월 7일 ~ 16일</time>1주년 「총짤 이벤트」</li>
+  <li><time>5월 1일</time>공식 노션 개설</li>
+  <li><time>4월 6일</time>사당 뱅브로스 사격장 모임</li>
+  <li><time>4월 5일</time>NTF팀 주최 곤지암 게임</li>
+  <li class="k"><time>1월 18일</time>건국대학교 주최 곤지암 게임</li>
 </ul>
 <figure><img src="/img/p/fest25-gear.jpg" alt="2025 축제 부스 전시 장비" loading="lazy"><figcaption>2025년 축제 부스에 전시한 장비</figcaption></figure>
 <figure><img src="/img/game-group-2501.jpg" alt="곤지암 연합 게임 단체 사진" loading="lazy"><figcaption>2025년 1월, 건국대 에어소프트 동아리 K.A.C 주관 곤지암 연합 게임</figcaption></figure>
 
 <h2 id="y2024">2024년 · 창립</h2>
 <ul class="tl">
-  <li class="k"><time>5월 7일</time>세에모 창립</li>
-  <li><time>5월 11일</time>첫 활동</li>
-  <li><time>6월 29일</time>사당 뱅브로스 사격장</li>
-  <li><time>7월 20일</time>마스코트 선정</li>
-  <li class="k"><time>7월 28일</time>가천대 · 세종대 연합 게임</li>
-  <li><time>8월 29일</time>사당역 뱅브로스 사격장</li>
-  <li><time>9월 28일</time>DX KOREA 방문</li>
-  <li><time>10월 4일</time>KADEX 참석</li>
-  <li><time>11월 26일</time>「세에모 에솦타임」 이벤트</li>
   <li><time>12월 27일</time>택티컬 모임</li>
+  <li><time>11월 26일</time>「세에모 에솦타임」 이벤트</li>
+  <li><time>10월 4일</time>KADEX 참석</li>
+  <li><time>9월 28일</time>DX KOREA 방문</li>
+  <li><time>8월 29일</time>사당역 뱅브로스 사격장</li>
+  <li class="k"><time>7월 28일</time>가천대 · 세종대 연합 게임</li>
+  <li><time>7월 20일</time>마스코트 선정</li>
+  <li><time>6월 29일</time>사당 뱅브로스 사격장</li>
+  <li><time>5월 11일</time>첫 활동</li>
+  <li class="k"><time>5월 7일</time>세에모 창립</li>
 </ul>
 <p class="muted">더 많은 사진과 영상은 <a href="''' + INSTA + '''" target="_blank" rel="noopener">인스타그램</a>에 올라와요.</p>
 '''
@@ -840,10 +840,10 @@ main = head('세에모 SAG | 세종대학교 에어소프트 소모임', '세종
   <h2>최근 활동</h2>
   <p class="sd">2026년에는 이런 것들을 했어요.</p>
   <ul class="recent">
-    <li><time>2026.05.09</time><b>여주 플레이그라운드 대학 연합전</b></li>
-    <li><time>2026.05.20 – 22</time><b>세종대 축제 부스 「세에모 레인지」</b></li>
-    <li><time>2026.07.04</time><b>노리마루 서바이벌 게임</b></li>
     <li><time>2026.11.14</time><b>여주 대학 연합전</b></li>
+    <li><time>2026.07.04</time><b>노리마루 서바이벌 게임</b></li>
+    <li><time>2026.05.20 – 22</time><b>세종대 축제 부스 「세에모 레인지」</b></li>
+    <li><time>2026.05.09</time><b>여주 플레이그라운드 대학 연합전</b></li>
   </ul>
   <a class="more" href="/activity/">2024년부터의 기록 전체 보기 →</a>
 </section>
