@@ -144,4 +144,3 @@ details .a{padding:14px 0 6px}
 .gal figcaption{padding:8px 12px 10px;margin:0;font-size:14px;color:var(--sub)}
 .gal figcaption b{color:var(--ink);display:block;font-size:14.5px}
 .gal .ph{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,#e4e2d8 0 12px,#dcd9cd 12px 24px);color:var(--sub);font-size:14px;font-weight:600}
-.steps > li > strong:first-child{display:block;margin-bottom:2px}
