@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>세에모 SAG | 세종대학교 에어소프트 소모임</title>
+<meta name="description" content="세종대 에어소프트 소모임 세에모(SAG). 사격장, 서바이벌 게임, 축제 사격 부스. 공용 장비로 몸만 와도 시작할 수 있어요.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/sag.css">
+<link rel="icon" type="image/png" href="/img/icon.png">
+<link rel="apple-touch-icon" href="/img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="세에모 SAG">
+<meta property="og:title" content="세에모 SAG | 세종대학교 에어소프트 소모임">
+<meta property="og:description" content="세종대 에어소프트 소모임 세에모(SAG). 사격장, 서바이벌 게임, 축제 사격 부스. 공용 장비로 몸만 와도 시작할 수 있어요.">
+<meta property="og:url" content="https://sag.muruk.kr/">
+<meta property="og:image" content="https://sag.muruk.kr/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.hero{background:var(--dark);color:#efe8d3;overflow:hidden;position:relative}
+.hero .in{max-width:1080px;margin:0 auto;padding:64px 20px 72px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.hero .logo{width:96px;height:96px;border-radius:50%;box-shadow:0 0 0 4px rgba(255,255,255,.08)}
+.hero h1{font-size:clamp(36px,5.6vw,60px);line-height:1.15;margin:18px 0 16px;color:#fff;letter-spacing:-.025em}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{font-size:19px;color:#cfc8ae;margin:0 0 28px;max-width:520px}
+.hero .ph{position:relative}
+.hero .in > *{min-width:0}
+.hero .ph img{border-radius:16px;width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.hero .ph .badge{position:absolute;left:-18px;bottom:26px;background:var(--orange);color:#fff;font-weight:800;padding:10px 16px;border-radius:10px;font-size:15px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.facts{background:var(--olive);color:#fff}
+.facts .in{max-width:1080px;margin:0 auto;padding:22px 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.facts b{display:block;font-size:24px;line-height:1.3}
+.facts span{font-size:14px;color:#dfe3c6}
+.sec{max-width:1080px;margin:0 auto;padding:76px 20px}
+.sec h2{font-size:clamp(26px,3.6vw,36px);letter-spacing:-.02em;margin:0 0 10px;line-height:1.3}
+.sec .eb{font-size:13px;font-weight:800;letter-spacing:.16em;color:var(--orange)}
+.sec .sd{color:var(--sub);font-size:18px;margin:0 0 34px;max-width:640px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{position:relative;border-radius:16px;overflow:hidden;min-height:380px;display:flex;align-items:flex-end;color:#fff;text-decoration:none;background:#333 center/cover}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(20,22,14,.88))}
+.tile div{position:relative;z-index:1;padding:24px}
+.tile h3{margin:0 0 6px;font-size:24px}
+.tile p{margin:0 0 10px;color:#e7e2cf;font-size:15.5px;line-height:1.6}
+.tile span{font-weight:800;color:#ffb27a;font-size:15px}
+.tile:hover{color:#fff}
+.tile:hover span{color:#fff}
+.band{background:var(--sand)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.nums div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.nums b{display:block;font-size:34px;color:var(--olive);line-height:1.2}
+.nums span{color:var(--sub);font-size:15px}
+.recent{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.recent li{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--olive2);border-radius:12px;padding:16px 18px}
+.recent time{font-size:13.5px;font-weight:800;color:var(--orange)}
+.recent b{display:block;font-size:16.5px;line-height:1.45;margin-top:4px}
+.safe{background:var(--dark);color:#efe8d3}
+.safe h2{color:#fff}
+.safe .sd{color:#cfc8ae}
+.rules4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:r}
+.rules4 div{border:1px solid #444b33;border-radius:12px;padding:18px;counter-increment:r}
+.rules4 div::before{content:"0" counter(r);display:block;font-weight:900;color:var(--orange);font-size:20px;margin-bottom:6px}
+.rules4 b{color:#fff;font-size:17px;display:block;margin-bottom:4px}
+.rules4 p{margin:0;color:#bdb79e;font-size:15px;line-height:1.6}
+.join{text-align:center}
+.join .sd{margin-left:auto;margin-right:auto}
+.more{display:inline-block;margin-top:22px;font-weight:800;text-decoration:none}
+@media (max-width:900px){
+  .hero .in{grid-template-columns:1fr;padding:44px 20px 52px;gap:30px}
+  .hero .ph{max-width:420px}
+  .hero .ph .badge{left:12px}
+  .facts .in{grid-template-columns:repeat(2,1fr)}
+  .tiles{grid-template-columns:1fr}
+  .tile{min-height:300px}
+  .split{grid-template-columns:1fr;gap:28px}
+  .recent{grid-template-columns:repeat(2,1fr)}
+  .rules4{grid-template-columns:repeat(2,1fr)}
+  .sec{padding:56px 20px}
+}
+@media (max-width:480px){.recent,.rules4{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="/"><img src="/img/icon.png" alt="">세에모 SAG<small>세종대 에어소프트 소모임</small></a>
+  <nav class="menu"><a href="/about/">소개</a><a href="/activity/">활동</a><a href="/gear/">공용 장비</a><a href="/start/">입문 가이드</a><a href="/shooting/">사격</a><a href="/game/">서바이벌 게임</a><a href="/rules/">회칙</a><a href="/join/" class="cta">가입·FAQ</a></nav>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div>
+    <img class="logo" src="/img/logo.png" alt="세에모 로고">
+    <h1>세종대에서<br><em>에어소프트</em> 하는 사람들</h1>
+    <p>사격장에서 표적을 쏘고, 다른 대학과 서바이벌 게임을 해요. 총이 없어도, 처음이어도 괜찮아요.</p>
+    <a class="btn p" href="/join/">가입 안내</a><a class="btn s" href="/start/" style="background:transparent;color:#efe8d3;border-color:#5a6146">처음이라면 →</a>
+  </div>
+  <div class="ph"><img src="/img/lineup.jpg" alt="세에모 공용 장비"><div class="badge">공용 장비 무료 대여</div></div>
+</div></section>
+
+<div class="facts"><div class="in">
+  <div><b>2024.05</b><span>창립</span></div>
+  <div><b>월 1회 이상</b><span>정기 모임</span></div>
+  <div><b data-g="sum">소총 6 · 권총 5</b><span>공용 장비</span></div>
+  <div><b>누구나</b><span>재학·휴학·졸업생 가입 가능</span></div>
+</div></div>
+
+<section class="sec">
+  <div class="eb">WHAT WE DO</div>
+  <h2>세에모에서 하는 것</h2>
+  <p class="sd">실탄보다 훨씬 싸고 가까운 취미예요. 세 가지를 주로 해요.</p>
+  <div class="tiles">
+    <a class="tile" href="/shooting/" style="background-image:url(/img/p/bang-pistol.jpg)"><div><h3>사격장</h3><p>사당, 도림천, 역삼 사격장에서 종이·철제·전자 표적을 쏴요.</p><span>사격 기초 보기 →</span></div></a>
+    <a class="tile" href="/game/" style="background-image:url(/img/p/yeoju5-run.jpg)"><div><h3>서바이벌 게임</h3><p>다른 대학 동아리와 곤지암, 여주 필드에서 팀 게임을 해요.</p><span>게임 규칙 보기 →</span></div></a>
+    <a class="tile" href="/activity/#booth" style="background-image:url(/img/p/fest26-booth.jpg)"><div><h3>축제 사격 부스</h3><p>세종대 축제에서 「세에모 레인지」를 열어 학우들에게 사격 체험을 선물해요.</p><span>활동 기록 보기 →</span></div></a>
+  </div>
+</section>
+
+<div class="band"><section class="sec"><div class="split">
+  <div>
+    <div class="eb">SHARED GEAR</div>
+    <h2>몸만 와도 괜찮아요</h2>
+    <p class="sd" style="margin-bottom:18px">회비와 부원들의 기증으로 모은 장비를 부원이라면 누구나 무료로 빌려요. 소총부터 보안경, 플레이트 캐리어까지 있어요.</p>
+    <a class="btn d" href="/gear/">공용 장비 목록 보기</a>
+  </div>
+  <div class="nums">
+    <div><b data-g="rifle">6정</b><span data-g="rifle-k">소총 · 전동 4, 가스 2</span></div>
+    <div><b data-g="pistol">5정</b><span>권총 · 가스, CO2, HPA</span></div>
+    <div><b data-g="goggle">8개</b><span>보안경</span></div>
+    <div><b data-g="battery">12개</b><span>전동건 리포 배터리</span></div>
+  </div>
+<script>
+/* 공용 장비 숫자: /data/gear.json(운영진 시트에서 2시간마다 자동 생성)으로 갱신. 실패하면 위 숫자 그대로 */
+(function(){
+function set(k,v){document.querySelectorAll('[data-g="'+k+'"]').forEach(function(e){e.textContent=v})}
+fetch('/data/gear.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  var rows=d.rows||[];if(rows.length<5)return;
+  var c={rifle:0,pistol:0,goggle:0,battery:0},k={};
+  rows.forEach(function(r){var q=parseInt(r[3],10);if(isNaN(q))q=r[0]=='소총'||r[0]=='권총'?1:0;var n=r[2]||'';
+    if(r[0]=='소총'){c.rifle+=q;var h=(r[1]||'').trim()||'기타';k[h]=(k[h]||0)+q}
+    else if(r[0]=='권총')c.pistol+=q;
+    else if(n.trim()=='보안경')c.goggle+=q;
+    else if(/배터리/.test(n))c.battery+=q;});
+  set('sum','소총 '+c.rifle+' · 권총 '+c.pistol);set('rifle',c.rifle+'정');set('pistol',c.pistol+'정');
+  set('goggle',c.goggle+'개');set('battery',c.battery+'개');
+  set('rifle-k','소총 · '+Object.keys(k).sort(function(a,b){return k[b]-k[a]}).map(function(h){return h+' '+k[h]}).join(', '));
+}).catch(function(){});
+})();
+</script>
+</div></section></div>
+
+<section class="sec">
+  <div class="eb">RECENT</div>
+  <h2>최근 활동</h2>
+  <p class="sd">2026년에는 이런 것들을 했어요.</p>
+  <ul class="recent">
+    <li><time>2026.05.09</time><b>여주 플레이그라운드 대학 연합전</b></li>
+    <li><time>2026.05.20 – 22</time><b>세종대 축제 부스 「세에모 레인지」</b></li>
+    <li><time>2026.07.04</time><b>노리마루 서바이벌 게임</b></li>
+    <li><time>2026.11.14</time><b>여주 대학 연합전</b></li>
+  </ul>
+  <a class="more" href="/activity/">2024년부터의 기록 전체 보기 →</a>
+</section>
+
+<section class="safe"><div class="sec">
+  <div class="eb">SAFETY FIRST</div>
+  <h2>안전이 먼저예요</h2>
+  <p class="sd">처음 오는 날 운영진이 직접 알려 드려요. 이 네 가지는 꼭 기억해 주세요.</p>
+  <div class="rules4">
+    <div><b>항상 장전되어 있다</b><p>모든 총에는 비비탄이 들어 있다고 생각해요.</p></div>
+    <div><b>총구는 사람 밖으로</b><p>게임이 아니면 사람에게 겨누지 않아요.</p></div>
+    <div><b>손가락은 방아쇠 밖</b><p>쏘지 않을 때는 방아쇠에서 손가락을 떼요.</p></div>
+    <div><b>보안경은 필수</b><p>사격장, 게임장 어디서든 꼭 써요.</p></div>
+  </div>
+  <a class="more" href="/rules/" style="color:#ffb27a">회칙 전체 보기 →</a>
+</div></section>
+
+<section class="sec join">
+  <div class="eb">JOIN US</div>
+  <h2>함께할래요?</h2>
+  <p class="sd">에어소프트, 사격, 밀리터리에 관심 있는 세종대 학우라면 누구나 환영해요. 재학·휴학·졸업생 모두 가능해요. 가입비는 한 번 5,000원이에요.</p>
+  <a class="btn p" href="/join/">가입 절차 보기</a><a class="btn s" href="https://www.instagram.com/sejong_airsoftgroup/" target="_blank" rel="noopener">인스타그램</a>
+</section>
+<footer class="foot"><div class="in">
+  <div><b>세에모 SAG</b> · 세종대학교 에어소프트 소모임 (Sejong Airsoft Group)<br>2024년 5월 창립 · 세종대 학내 비공식 소모임</div>
+  <div><a href="https://www.instagram.com/sejong_airsoftgroup/" target="_blank" rel="noopener">인스타그램 @sejong_airsoftgroup</a> · <a href="/join/">가입 안내</a> · <a href="/rules/">회칙</a><br>에어소프트건은 사격장·게임장에서만 사용해요.</div>
+</div></footer>
+</body>
+</html>

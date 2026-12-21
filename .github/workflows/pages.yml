@@ -1,0 +1,58 @@
+# sag.muruk.kr 배포
+# - main에 올리면 배포
+# - 2시간마다 공용 장비 시트를 읽어 바뀌었을 때만 배포 (시크릿 SAG_SA_KEY 필요)
+name: deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '7 */2 * * *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 사이트 파일 모으기 (tools, 문서 제외)
+        run: |
+          mkdir _site
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'tools' --exclude '*.md' --exclude '_site' ./ _site/
+          test -f _site/index.html && test -f _site/CNAME
+      - name: 공용 장비 시트 가져오기
+        id: gear
+        continue-on-error: true
+        env:
+          SAG_SA_KEY: ${{ secrets.SAG_SA_KEY }}
+          SAG_SHEET_ID: 1R6gZlTqq1UKe5A7bIw_1ZNU2RcZGIsvC2om6i3SNvbU
+        run: |
+          pip install -q google-auth requests
+          python3 .github/scripts/sag_gear.py _site/data
+          if [ "${{ github.event_name }}" = schedule ]; then
+            curl -s https://sag.muruk.kr/data/gear.json -o live.json || true
+            if [ ! -f _site/data/gear.json ] || cmp -s live.json _site/data/gear.json; then echo same=1 >> $GITHUB_OUTPUT; fi
+          fi
+      - name: 시트를 못 읽었으면 지금 사이트의 장비 목록 유지
+        run: |
+          if [ ! -f _site/data/gear.json ]; then
+            mkdir -p _site/data
+            curl -sf https://sag.muruk.kr/data/gear.json -o _site/data/gear.json || rm -f _site/data/gear.json
+          fi
+      - uses: actions/configure-pages@v5
+        if: github.event_name != 'schedule' || (steps.gear.outcome == 'success' && steps.gear.outputs.same != '1')
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'schedule' || (steps.gear.outcome == 'success' && steps.gear.outputs.same != '1')
+        with:
+          path: _site
+      - id: d
+        if: github.event_name != 'schedule' || (steps.gear.outcome == 'success' && steps.gear.outputs.same != '1')
+        uses: actions/deploy-pages@v4
